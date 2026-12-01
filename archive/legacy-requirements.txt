@@ -6,6 +6,6 @@ statsmodels==0.14.2
 ipykernel==6.29.4
 fsspec==2024.3.1
 openpyxl==3.1.2
-xgboost==2.0.3
+xgboost==3.2.0
 PyInstaller==6.7.0
 nltk
